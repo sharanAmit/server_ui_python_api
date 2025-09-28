@@ -1,0 +1,9 @@
+# Database Configuration
+MONGODB_URL=mongodb://localhost:27017
+
+# Security
+SECRET_KEY=xK9vN2mP8qR5sT7uW1zA3bC6dE9fH4gJ2kL8mN5pQ7r
+
+# Optional: Add other environment variables as needed
+# DEBUG=True
+# PORT=8000
